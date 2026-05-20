@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeFlow | Organisez votre temps</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Time<span>Flow</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#app">Mes Tâches</a></li>
+            <li><a href="#focus">Focus Mode</a></li>
+        </ul>
+    </nav>
+
+    <section class="stats-dashboard">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-info">
+                        <h3 id="total-tasks">0</h3>
+                        <p>Tâches au total</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⏳</div>
+                    <div class="stat-info">
+                        <h3 id="pending-tasks">0</h3>
+                        <p>En cours</p>
+                    </div>
+                </div>
+                <div class="stat-card completed-stat">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-info">
+                        <h3 id="finished-tasks">0</h3>
+                        <p>Terminées</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Chaque minute compte !</h1>
+            <p>Le gestionnaire de temps moderne pour booster votre productivité au quotidien.</p>
+            <a href="#app" class="btn-main">Commencer maintenant</a>
+        </div>
+    </header>
+
+    <section id="app" class="dashboard">
+        <div class="container">
+            <h2 class="section-title">Gestion des Tâches</h2>
+            
+        <form id="task-form" class="glass-form">
+            <div class="input-group">
+                <label for="task-title">Action</label>
+                <input type="text" id="task-title" placeholder="Que voulez-vous faire ?" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="task-category">Catégorie</label>
+                <select id="task-category">
+                    <option value="Prière">Prière</option>
+                    <option value="Études">Études</option>
+                    <option value="Travail">Travail</option>
+                    <option value="Sport">Sport</option>
+                    <option value="Voyage">Voyage</option>
+                    <option value="Santé">Santé</option>
+                    <option value="Personnel">Personnel</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="task-priority">Priorité</label>
+                <select id="task-priority">
+                    <option value="basse">Basse</option>
+                    <option value="moyenne" selected>Moyenne</option>
+                    <option value="haute">Haute</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="task-deadline">Échéance</label>
+                <input type="datetime-local" id="task-deadline" required>
+            </div>
+
+            <button type="submit" class="btn-add">Ajouter</button>
+        </form>
+
+            <div id="tasks-container" class="tasks-grid">
+                </div>
+        </div>
+    </section>
+
+    <section id="focus" class="pomodoro-section">
+        <div class="container">
+            <h2 class="section-title">Mode Concentration </h2>
+            <div class="pomodoro-card glass-card">
+                <div class="timer-display" id="timer">25:00</div>
+                <div class="timer-modes">
+                    <button class="btn-mode active" onclick="setTimer(25)">Focus</button>
+                    <button class="btn-mode" onclick="setTimer(5)">Pause</button>
+                </div>
+                <div class="timer-controls">
+                    <button id="start-btn" class="btn-main">Démarrer</button>
+                    <button id="reset-btn" class="btn-sub">Réinitialiser</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
