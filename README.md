@@ -18,4 +18,3 @@
 - **Organisation par Catégories :** Tri des tâches selon des besoins précis (*Études, Travail, Prière, Sport, Voyage, Santé, Personnel*).
 - **Suivi des Priorités & Échéances :** Attribution d'un niveau d'urgence (*Basse, Moyenne, Haute*) et d'une date limite de réalisation.
 - **Mode Concentration :** Interface optimisée pour éviter les distractions.
--
